@@ -1,0 +1,12 @@
+
+name: My First JavaScript Action
+description: A simple JavaScript app
+
+inputs:
+  name:
+    description: Name of the user
+    required: true
+
+runs:
+  using: node20
+  main: main.js
