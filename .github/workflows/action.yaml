@@ -1,0 +1,26 @@
+
+name: My first JavaScript app
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Checkout code
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # 2. Install Node.js
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # 3. Run our custom JavaScript action
+      - name: Run my action
+        uses: ./
+        with:
+          name: Abhilash
